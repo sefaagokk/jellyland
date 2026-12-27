@@ -35,22 +35,17 @@ There is no timer, so you can think as long as you like. The game is free, plays
   </tr>
 </table>
 
-## 20 lands, 500 levels
+## Colorful lands
 
-Every land has 25 levels, its own colors and its own scenery. The last level of each land is its peak.
+The journey starts in the Strawberry Garden. Every land has its own colors, its own scenery and its own twist, and the last level of each land is its peak. The map will keep growing with updates.
 
-| Levels | Land | Levels | Land |
+| | | | |
 | --- | --- | --- | --- |
-| 1–25 | Strawberry Garden | 251–275 | Emerald Lotus Lake |
-| 26–50 | Beehive Meadow | 276–300 | Magnetic Reef Bay |
-| 51–75 | Cocoa Forest | 301–325 | Storm Cape |
-| 76–100 | Glacier Fjord | 326–350 | Amethyst Crystal Cave |
-| 101–125 | Star Observatory | 351–375 | Dragon Fruit Forest |
-| 126–150 | Red Lantern Temple | 376–400 | Peach Arch Garden |
-| 151–175 | Red Apple Orchard | 401–425 | Amber Clock City |
-| 176–200 | Sunny Citrus Cove | 426–450 | Vanilla Cloud Kingdom |
-| 201–225 | Pineapple Island | 451–475 | Northern Lights Peak |
-| 226–250 | Bamboo Valley | 476–500 | Rainbow Crown Peak |
+| Strawberry Garden | Beehive Meadow | Cocoa Forest | Glacier Fjord |
+| Star Observatory | Red Lantern Temple | Red Apple Orchard | Sunny Citrus Cove |
+| Pineapple Island | Bamboo Valley | Emerald Lotus Lake | Magnetic Reef Bay |
+| Storm Cape | Amethyst Crystal Cave | Dragon Fruit Forest | Peach Arch Garden |
+| Amber Clock City | Vanilla Cloud Kingdom | Northern Lights Peak | Rainbow Crown Peak |
 
 Marshmallow walls, sticky honey, portals, magnets, heavy clouds and more: new rules are waiting along the way.
 
