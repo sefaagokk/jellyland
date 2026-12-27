@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <b>Coming soon to Android and iOS</b>
+  <b>Coming soon to Android and iOS</b><br>
+  <a href="https://jellyland.web.app">jellyland.web.app</a>
 </p>
 
 ## The game
@@ -67,15 +68,15 @@ Marshmallow walls, sticky honey, portals, magnets, heavy clouds and more: new ru
 - Levels, stars, lives, jokers and settings are stored on your phone.
 - If you link a Google account, you can delete it and its saved progress in Settings at any time.
 
-[Privacy Policy](https://jellypopia.web.app/privacy)
+[Privacy Policy](https://jellyland.web.app/privacy)
 
 ## Support
 
-Found a bug or have an idea? Use **Contact Us** in the game's settings, or the contact address in the [privacy policy](https://jellypopia.web.app/privacy). For bug reports, please include your phone model, the level number and a short description of what happened.
+Found a bug or have an idea? Use **Contact Us** in the game's settings, or write to destek.jellyland@gmail.com. For bug reports, please include your phone model, the level number and a short description of what happened.
 
 ## About this repository
 
-This repository introduces the game. The game's own source code is not public.
+This repository introduces the game and holds its website (`website/`). The game's own source code is not public.
 
 ## Copyright
 
