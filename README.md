@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="images/banner.png" alt="Jellypopia: slide, match and pop the jellies" width="820">
+  <img src="images/banner.png" alt="Jellyland: slide, match and pop the jellies" width="820">
 </p>
 
-<h1 align="center">Jellypopia</h1>
+<h1 align="center">Jellyland</h1>
 
 <p align="center">
   A sweet little puzzle game about sliding jellies.<br>
@@ -79,6 +79,6 @@ This repository introduces the game. The game's own source code is not public.
 
 ## Copyright
 
-© 2026 Sefa Gök. All rights reserved. The Jellypopia name, artwork and other content may not be reused without permission.
+© 2026 Sefa Gök. All rights reserved. The Jellyland name, artwork and other content may not be reused without permission.
 
 Google Play is a trademark of Google LLC. App Store is a trademark of Apple Inc.
