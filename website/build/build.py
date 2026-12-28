@@ -44,7 +44,7 @@ T = {
         "peak_p": "Her bölgenin son bölümü o bölgenin zirvesidir. Zirveyi açmak için bölgede topladığın yıldızlar gerekir. Zirvede 1 hamlen kalırsa da üç yıldız alırsın. Zirveyi geçince yeni bölge açılır.",
         "win_alt": "Üç yıldızla biten bir bölüm",
         "jokers_k": "Jokerler", "jokers_h": "Takıldığında yanında",
-        "jokers_p": "Jokerler yolculuk boyunca birer birer açılır. Bölümleri üç yıldızla bitirerek yenilerini kazanırsın.",
+        "jokers_p": "Jokerler yolculuk boyunca birer birer açılır. Her 5. bölümü üç yıldızla bitirince yenisini kazanırsın.",
         "jokers": [("undo", "Geri Al", "Son hamleni geri alır.", "Baştan açık"), ("hammer", "Çekiç", "Yolunu kapatan bir engeli kırar.", "10. bölüm"),
                    ("swap", "Değiştir", "İki jölenin yerini değiştirir.", "25. bölüm"), ("magnet", "Mıknatıs", "Bir jöleyi eşine çekip patlatır.", "50. bölüm")],
         "jokers_alt": "Yıldız Gözlemevi'nden bir bölüm, altta jokerler",
@@ -80,7 +80,7 @@ T = {
         "peak_p": "The last level of every land is its peak. The stars you collect in the land open it. At a peak, one move left is enough for three stars. Passing it opens the next land.",
         "win_alt": "A level finished with three stars",
         "jokers_k": "Jokers", "jokers_h": "There when you are stuck",
-        "jokers_p": "Jokers open one by one along the way. Finish levels with three stars to earn more of them.",
+        "jokers_p": "Jokers open one by one along the way. Finish every 5th level with three stars to earn another one.",
         "jokers": [("undo", "Undo", "Takes back your last move.", "From the start"), ("hammer", "Hammer", "Breaks an obstacle in your way.", "Level 10"),
                    ("swap", "Swap", "Swaps the places of two jellies.", "Level 25"), ("magnet", "Magnet", "Pulls a jelly to its match and pops them.", "Level 50")],
         "jokers_alt": "A level in Star Observatory with the jokers below the board",
@@ -247,6 +247,7 @@ DOCS = {
 <p>Bir hata bildiriyorsan telefonunun modelini, bölüm numarasını ve ne olduğunu kısaca yaz.</p><p><a class="btn" href="mailto:{MAIL}?subject=Jellyland">E-posta gönder</a></p>
 <h2>Sık sorulanlar</h2>
 <h3>Canlarım ne zaman dolar?</h3><p>En fazla 5 canın olur. Eksik canlar 15 dakikada bir birer birer dolar.</p>
+<h3>Bölümden çıkarsam canım gider mi?</h3><p>Hamle yaptıysan ya da joker kullandıysan 1 can gider. Henüz hiçbir şey yapmadıysan canın eksilmez.</p>
 <h3>Telefon değiştirirsem ilerlemem kaybolur mu?</h3><p>Ayarlar'dan Google hesabını bağlarsan bitirdiğin bölümler ve yıldızların yeni telefonunda geri gelir. Canlar ve jokerler telefonda kalır.</p>
 <h3>Bölge zirvesi neden kilitli?</h3><p>Zirveyi açmak için o bölgenin bölümlerinden yeterince yıldız toplaman gerekir. Eski bölümleri daha az hamleyle bitirerek yıldızlarını artırabilirsin.</p>
 <h3>Bir satın alımla ilgili sorun yaşıyorum.</h3><p>Bize sipariş numaranla birlikte yaz. Para iadelerini Google Play ve App Store yürütür.</p>"""),
@@ -255,6 +256,7 @@ DOCS = {
 <p>If you are reporting a bug, please include your phone model, the level number and a short description of what happened.</p><p><a class="btn" href="mailto:{MAIL}?subject=Jellyland">Send an email</a></p>
 <h2>Common questions</h2>
 <h3>When do my lives refill?</h3><p>You can have up to 5 lives. Missing lives come back one by one, every 15 minutes.</p>
+<h3>Do I lose a life if I leave a level?</h3><p>You lose one life if you have made a move or used a joker. If you have not done anything yet, you keep it.</p>
 <h3>Will I lose my progress on a new phone?</h3><p>If you link your Google account in Settings, your finished levels and stars come back on the new phone. Lives and jokers stay on the old one.</p>
 <h3>Why is a zone peak locked?</h3><p>You need enough stars from the levels of that land. Finish earlier levels in fewer moves to get more stars.</p>
 <h3>I have a problem with a purchase.</h3><p>Write to us with your order number. Refunds are handled by Google Play and the App Store.</p>"""),

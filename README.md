@@ -52,7 +52,7 @@ Marshmallow walls, sticky honey, portals, magnets, heavy clouds and more: new ru
 ## Features
 
 - **Stars.** Solve a level in fewer moves to earn up to three stars.
-- **Jokers.** Undo, Hammer, Swap and Magnet help when you are stuck. Earn more of them by finishing levels with three stars.
+- **Jokers.** Undo, Hammer, Swap and Magnet help when you are stuck. Finish every 5th level with three stars to earn another one.
 - **Saved progress.** Link your Google account if you want to keep your levels and stars. It is optional.
 - **10 languages.** English, Turkish, Spanish, Portuguese, Indonesian, German, French, Japanese, Hindi and Arabic.
 - **Ads and purchases.** The game contains ads and optional in-app purchases, including a one-time purchase that removes banner and full-screen ads.
