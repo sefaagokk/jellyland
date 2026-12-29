@@ -248,7 +248,7 @@ DOCS = {
 <h2>Sık sorulanlar</h2>
 <h3>Canlarım ne zaman dolar?</h3><p>En fazla 5 canın olur. Eksik canlar 15 dakikada bir birer birer dolar.</p>
 <h3>Bölümden çıkarsam canım gider mi?</h3><p>Hamle yaptıysan ya da joker kullandıysan 1 can gider. Henüz hiçbir şey yapmadıysan canın eksilmez.</p>
-<h3>Telefon değiştirirsem ilerlemem kaybolur mu?</h3><p>Ayarlar'dan Google hesabını bağlarsan bitirdiğin bölümler ve yıldızların yeni telefonunda geri gelir. Canlar ve jokerler telefonda kalır.</p>
+<h3>Telefon değiştirirsem ilerlemem kaybolur mu?</h3><p>Ayarlar'dan Google hesabını (iPhone'da Apple hesabını da) bağlarsan bitirdiğin bölümler ve yıldızların yeni telefonunda geri gelir. Canlar ve jokerler telefonda kalır.</p>
 <h3>Bölge zirvesi neden kilitli?</h3><p>Zirveyi açmak için o bölgenin bölümlerinden yeterince yıldız toplaman gerekir. Eski bölümleri daha az hamleyle bitirerek yıldızlarını artırabilirsin.</p>
 <h3>Bir satın alımla ilgili sorun yaşıyorum.</h3><p>Bize sipariş numaranla birlikte yaz. Para iadelerini Google Play ve App Store yürütür.</p>"""),
     ("support", "en"): ("Support", "Something wrong, or an idea to share? Feel free to write.", f"""
@@ -257,16 +257,16 @@ DOCS = {
 <h2>Common questions</h2>
 <h3>When do my lives refill?</h3><p>You can have up to 5 lives. Missing lives come back one by one, every 15 minutes.</p>
 <h3>Do I lose a life if I leave a level?</h3><p>You lose one life if you have made a move or used a joker. If you have not done anything yet, you keep it.</p>
-<h3>Will I lose my progress on a new phone?</h3><p>If you link your Google account in Settings, your finished levels and stars come back on the new phone. Lives and jokers stay on the old one.</p>
+<h3>Will I lose my progress on a new phone?</h3><p>If you link your Google account (or your Apple account on iPhone) in Settings, your finished levels and stars come back on the new phone. Lives and jokers stay on the old one.</p>
 <h3>Why is a zone peak locked?</h3><p>You need enough stars from the levels of that land. Finish earlier levels in fewer moves to get more stars.</p>
 <h3>I have a problem with a purchase.</h3><p>Write to us with your order number. Refunds are handled by Google Play and the App Store.</p>"""),
     ("privacy", "tr"): ("Gizlilik Politikası", f"Son güncelleme: {UPDATED['tr']}", f"""
 <p>Jellyland, Sefa Gök tarafından geliştirilen bir bulmaca oyunudur. Bu sayfa oyunun hangi bilgileri neden kullandığını anlatır.</p>
 <h2>Telefonunda kalanlar</h2><p>Bölümlerin, yıldızların, canların, jokerlerin ve ayarların telefonunda saklanır. Oynamak için hesap açman gerekmez.</p>
-<h2>Google ile oturum açarsan</h2><p>Bu isteğe bağlıdır ve tek amacı ilerlemeni saklamaktır. Oturum açtığında:</p>
-<ul><li>Google hesabının e-posta adresi, adı ve profil fotoğrafı bağlantısı Google Firebase hesap sisteminde tutulur.</li><li>Bitirdiğin bölümler, yıldızların ve açılan son bölüm Google Firebase veritabanında (Avrupa) saklanır.</li></ul>
+<h2>Google veya Apple ile oturum açarsan</h2><p>Bu isteğe bağlıdır ve tek amacı ilerlemeni saklamaktır. Oturum açtığında:</p>
+<ul><li>Google ile girersen hesabının e-posta adresi, adı ve profil fotoğrafı bağlantısı Google Firebase hesap sisteminde tutulur.</li><li>Apple ile girersen Apple'ın verdiği hesap numarası ve Apple paylaşırsa e-posta adresin (ya da Apple'ın gizli e-posta adresi) aynı sistemde tutulur. Adını istemeyiz.</li><li>Bitirdiğin bölümler, yıldızların ve açılan son bölüm Google Firebase veritabanında (Avrupa) saklanır.</li></ul>
 <p>Bu bilgileri reklam için kullanmayız ve satmayız.</p>
-<h2>Reklamlar</h2><p>Oyundaki reklamları Google AdMob gösterir. AdMob; reklam kimliği, IP adresi, yaklaşık konum, cihaz bilgileri ve reklamlarla etkileşim gibi verileri reklam göstermek, ölçmek ve kötüye kullanımı önlemek için işleyebilir. Yasaların gerektirdiği ülkelerde reklamlardan önce iznin sorulur. Ayrıntılar: <a href="{GOOGLE}">Google, iş ortaklarının sitelerindeki ve uygulamalarındaki bilgileri nasıl kullanır</a>. Reklam kimliğini telefonunun ayarlarından sıfırlayabilir veya silebilirsin.</p>
+<h2>Reklamlar</h2><p>Oyundaki reklamları Google AdMob gösterir. AdMob; reklam kimliği, IP adresi, yaklaşık konum, cihaz bilgileri ve reklamlarla etkileşim gibi verileri reklam göstermek, ölçmek ve kötüye kullanımı önlemek için işleyebilir. Yasaların gerektirdiği ülkelerde reklamlardan önce iznin sorulur. iPhone'da ayrıca Apple'ın izin penceresi bir kez açılır; izin vermezsen oyun aynı çalışır, reklam kimliğin kullanılmaz ve reklamlar sana daha az uyarlanır. Bu kararı iPhone Ayarları'nda Gizlilik ve Güvenlik › Takip bölümünden değiştirebilirsin. Ayrıntılar: <a href="{GOOGLE}">Google, iş ortaklarının sitelerindeki ve uygulamalarındaki bilgileri nasıl kullanır</a>. Reklam kimliğini telefonunun ayarlarından sıfırlayabilir veya silebilirsin.</p>
 <h2>Satın alımlar</h2><p>Ödemeleri Google Play veya App Store alır. Kart bilgilerini görmeyiz. Oyun yalnızca hangi ürünün satın alındığını ve sipariş numarasını öğrenir, bunları telefonunda saklar.</p>
 <h2>Hesabını ve verilerini silme</h2><p>Oyunda <b>Ayarlar › Hesabı sil</b> adımını izle ya da <a href="/tr/hesap-silme">hesap silme sayfasına</a> bak.</p>
 <h2>Çocuklar</h2><p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek kişisel bilgi toplamayız.</p>
@@ -275,10 +275,10 @@ DOCS = {
     ("privacy", "en"): ("Privacy Policy", f"Last updated: {UPDATED['en']}", f"""
 <p>Jellyland is a puzzle game developed by Sefa Gök. This page explains what information the game uses and why.</p>
 <h2>What stays on your phone</h2><p>Your levels, stars, lives, jokers and settings are stored on your phone. You do not need an account to play.</p>
-<h2>If you sign in with Google</h2><p>This is optional and its only purpose is to keep your progress. When you sign in:</p>
-<ul><li>The email address, name and profile photo link of your Google account are kept in the Google Firebase account system.</li><li>The levels you finished, your stars and the last level you opened are stored in a Google Firebase database (Europe).</li></ul>
+<h2>If you sign in with Google or Apple</h2><p>This is optional and its only purpose is to keep your progress. When you sign in:</p>
+<ul><li>With Google, the email address, name and profile photo link of your account are kept in the Google Firebase account system.</li><li>With Apple, the account number Apple gives us and, if Apple shares it, your email address (or Apple's private relay address) are kept in the same system. We do not ask for your name.</li><li>The levels you finished, your stars and the last level you opened are stored in a Google Firebase database (Europe).</li></ul>
 <p>We do not use this information for ads and we do not sell it.</p>
-<h2>Ads</h2><p>Ads in the game are shown by Google AdMob. AdMob may process data such as the advertising ID, IP address, approximate location, device information and interactions with ads in order to show and measure ads and to prevent abuse. Where the law requires it, you are asked for consent before ads are shown. Details: <a href="{GOOGLE}">How Google uses information from sites or apps that use its services</a>. You can reset or delete the advertising ID in your phone's settings.</p>
+<h2>Ads</h2><p>Ads in the game are shown by Google AdMob. AdMob may process data such as the advertising ID, IP address, approximate location, device information and interactions with ads in order to show and measure ads and to prevent abuse. Where the law requires it, you are asked for consent before ads are shown. On iPhone, Apple's permission window also opens once; if you say no, the game plays the same, your advertising ID is not used and ads are less tailored to you. You can change this in iPhone Settings under Privacy & Security › Tracking. Details: <a href="{GOOGLE}">How Google uses information from sites or apps that use its services</a>. You can reset or delete the advertising ID in your phone's settings.</p>
 <h2>Purchases</h2><p>Payments are handled by Google Play or the App Store. We never see your card details. The game only learns which product was bought and its order number, and keeps them on your phone.</p>
 <h2>Deleting your account and data</h2><p>In the game, open <b>Settings › Delete account</b>, or see the <a href="/delete-account">account deletion page</a>.</p>
 <h2>Children</h2><p>The game is not directed at children under 13 and we do not knowingly collect personal information from them.</p>
@@ -287,19 +287,19 @@ DOCS = {
     ("delete", "tr"): ("Hesap silme", "Hesabını ve buluttaki ilerlemeni istediğin zaman silebilirsin.", f"""
 <h2>Oyunun içinden</h2><ol><li>Jellyland'i aç ve <b>Ayarlar</b>'a gir.</li><li><b>Hesabı sil</b>'e dokun ve onayla.</li></ol><p>Hesabın ve buluttaki ilerlemen hemen silinir.</p>
 <h2>Oyuna giremiyorsan</h2><p>Bağlı olan e-posta adresinden {mail(subject="Jellyland%20hesap%20silme")} adresine yaz. İsteğin en geç 30 gün içinde yerine getirilir.</p>
-<h2>Neler silinir?</h2><ul><li>Google hesabından gelen e-posta adresi, ad ve profil fotoğrafı bağlantısı</li><li>Bulutta saklanan bölümlerin ve yıldızların</li></ul>
+<h2>Neler silinir?</h2><ul><li>Google veya Apple hesabından gelen bilgiler (e-posta adresi ve varsa ad ile profil fotoğrafı bağlantısı)</li><li>Bulutta saklanan bölümlerin ve yıldızların</li></ul>
 <p>Telefonundaki kayıtlar oyunu kaldırınca silinir. Satın alma kayıtlarını Google Play ve App Store kendi kurallarına göre tutar.</p>"""),
     ("delete", "en"): ("Delete account", "You can delete your account and cloud progress whenever you like.", f"""
 <h2>In the game</h2><ol><li>Open Jellyland and go to <b>Settings</b>.</li><li>Tap <b>Delete account</b> and confirm.</li></ol><p>Your account and your progress in the cloud are deleted right away.</p>
 <h2>If you cannot open the game</h2><p>Write to {mail(subject="Jellyland%20account%20deletion")} from the linked email address. Your request is completed within 30 days.</p>
-<h2>What is deleted?</h2><ul><li>The email address, name and profile photo link from your Google account</li><li>Your levels and stars stored in the cloud</li></ul>
+<h2>What is deleted?</h2><ul><li>The details from your Google or Apple account (email address and, if present, name and profile photo link)</li><li>Your levels and stars stored in the cloud</li></ul>
 <p>Data on your phone is removed when you uninstall the game. Google Play and the App Store keep purchase records under their own rules.</p>"""),
     ("terms", "tr"): ("Kullanım Koşulları", f"Son güncelleme: {UPDATED['tr']}", f"""
 <p>Jellyland'i indirerek veya oynayarak bu koşulları kabul edersin. Oyunun geliştiricisi Sefa Gök'tür.</p>
 <h2>Oyunu kullanma</h2><p>Oyunu kişisel eğlencen için, ücretsiz oynayabilirsin. Oyunu kopyalayamaz, satamaz, değiştirip dağıtamaz ya da hile araçlarıyla kullanamazsın.</p>
 <h2>Yaş</h2><p>Oyun 13 yaş ve üzeri içindir. Ülkende reşit sayılmıyorsan satın alımlar için ebeveyninin izni gerekir.</p>
 <h2>Satın alımlar</h2><p>Joker paketleri ve reklam kaldırma isteğe bağlıdır. Ödemeleri Google Play veya App Store alır, iadelerde onların kuralları ve yasal hakların geçerlidir. Jokerler oyun içindir, paraya çevrilemez ve başka hesaba aktarılamaz. Reklam kaldırma, banner ve tam ekran reklamları kaldırır; ödül için izlemeyi senin seçtiğin reklamlar kalır.</p>
-<h2>İlerlemen</h2><p>Google hesabını bağlamazsan ilerlemen yalnızca telefonunda durur ve oyunu kaldırınca kaybolabilir.</p>
+<h2>İlerlemen</h2><p>Hesabını bağlamazsan ilerlemen yalnızca telefonunda durur ve oyunu kaldırınca kaybolabilir.</p>
 <h2>Haklar</h2><p>Jellyland adı, çizimleri, bölümleri ve kodu Sefa Gök'e aittir. Müzik ve yazı tipleri kendi lisanslarıyla kullanılır.</p>
 <h2>Değişiklikler ve sorumluluk</h2><p>Oyunu geliştirebilir, bir özelliğini değiştirebilir veya kaldırabiliriz. Oyunu hatasız ve kesintisiz tutmaya çalışırız ama bunu garanti edemeyiz. Yasaların sana tanıdığı tüketici hakları saklıdır.</p>
 <h2>İletişim</h2><p>Soruların için: {mail()}</p>"""),
@@ -308,7 +308,7 @@ DOCS = {
 <h2>Using the game</h2><p>You may play the game for free, for your own enjoyment. You may not copy it, sell it, distribute changed versions of it or use it with cheating tools.</p>
 <h2>Age</h2><p>The game is for ages 13 and up. If you are not an adult in your country, you need a parent's permission for purchases.</p>
 <h2>Purchases</h2><p>Joker packs and ad removal are optional. Payments are handled by Google Play or the App Store, and their rules and your legal rights apply to refunds. Jokers are for use in the game, cannot be exchanged for money and cannot be moved to another account. Ad removal takes away banner and full-screen ads; the ads you choose to watch for a reward remain.</p>
-<h2>Your progress</h2><p>If you do not link a Google account, your progress stays only on your phone and may be lost when you uninstall the game.</p>
+<h2>Your progress</h2><p>If you do not link an account, your progress stays only on your phone and may be lost when you uninstall the game.</p>
 <h2>Rights</h2><p>The Jellyland name, artwork, levels and code belong to Sefa Gök. Music and fonts are used under their own licenses.</p>
 <h2>Changes and liability</h2><p>We may improve the game and change or remove features. We try to keep it free of errors and interruptions but cannot guarantee it. Your consumer rights under the law are not affected.</p>
 <h2>Contact</h2><p>Questions: {mail()}</p>"""),
